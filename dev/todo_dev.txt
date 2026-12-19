@@ -1,0 +1,7 @@
+Dev branch practice to-do
+=========================
+
+1. Add first dev files (done in commit 1)
+2. Add a calculator (done in commit 2)
+3. Update hello_dev with a farewell (planned)
+4. Add average to the calculator (planned)
